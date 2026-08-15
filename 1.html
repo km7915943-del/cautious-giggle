@@ -1,0 +1,864 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DEV-DYNASTY | Civic Issue Reporting</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<header class="navbar">
+
+    <div class="logo">
+        <div class="logo-icon">
+            <i class="fa-solid fa-city"></i>
+        </div>
+
+        <div>
+            <h2>DEV-DYNASTY</h2>
+            <p>Civic Intelligence Platform</p>
+        </div>
+    </div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#report">Report Issue</a>
+        <a href="#track">Track</a>
+        <a href="#dashboard">Dashboard</a>
+        <a href="#about">About</a>
+    </nav>
+
+    <button class="login-btn">
+        <i class="fa-solid fa-user"></i>
+        Login
+    </button>
+
+</header>
+
+
+<!-- ================= HERO ================= -->
+
+<section id="home" class="hero">
+
+    <div class="hero-content">
+
+        
+
+        <h1>
+            Report Civic Issues.
+            <span>Build a Better City.</span>
+        </h1>
+
+        <p>
+            DEV-DYNASTY is an intelligent crowdsourced platform
+            that connects citizens with government departments
+            to report, track and resolve civic problems.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="#report" class="primary-btn">
+                <i class="fa-solid fa-plus"></i>
+                Report an Issue
+            </a>
+
+            <a href="#track" class="secondary-btn">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                Track Complaint
+            </a>
+
+        </div>
+
+        <div class="hero-features">
+
+            <span>
+                <i class="fa-solid fa-location-dot"></i>
+                GPS Enabled
+            </span>
+
+            <span>
+                <i class="fa-solid fa-robot"></i>
+                AI Powered
+            </span>
+
+            <span>
+                <i class="fa-solid fa-bolt"></i>
+                Real Time
+            </span>
+
+            <span>
+                <i class="fa-solid fa-shield"></i>
+                Transparent
+            </span>
+
+        </div>
+
+    </div>
+
+
+    <!-- Dashboard Preview -->
+
+    <div class="dashboard-preview">
+
+        <div class="preview-header">
+
+            <h3>
+                <i class="fa-solid fa-map"></i>
+                Live Civic Issues
+            </h3>
+
+            <span class="live">
+                ● LIVE
+            </span>
+
+        </div>
+
+        <div class="map">
+
+            <div class="road road1"></div>
+            <div class="road road2"></div>
+            <div class="road road3"></div>
+
+            <div class="marker marker1">
+                <i class="fa-solid fa-road"></i>
+            </div>
+
+            <div class="marker marker2">
+                <i class="fa-solid fa-trash"></i>
+            </div>
+
+            <div class="marker marker3">
+                <i class="fa-solid fa-lightbulb"></i>
+            </div>
+
+            <div class="map-label">
+                <i class="fa-solid fa-location-dot"></i>
+                Pune City
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= STATISTICS ================= -->
+
+<section class="statistics">
+
+    <div class="stat-box">
+
+        <div class="stat-icon">
+            <i class="fa-solid fa-file-lines"></i>
+        </div>
+
+        <div>
+            <h2>1,275+</h2>
+            <p>Total Reports</p>
+        </div>
+
+    </div>
+
+
+    <div class="stat-box">
+
+        <div class="stat-icon">
+            <i class="fa-solid fa-clock"></i>
+        </div>
+
+        <div>
+            <h2>148</h2>
+            <p>Pending Issues</p>
+        </div>
+
+    </div>
+
+
+    <div class="stat-box">
+
+        <div class="stat-icon">
+            <i class="fa-solid fa-circle-check"></i>
+        </div>
+
+        <div>
+            <h2>1,127</h2>
+            <p>Resolved Issues</p>
+        </div>
+
+    </div>
+
+
+    <div class="stat-box">
+
+        <div class="stat-icon">
+            <i class="fa-solid fa-users"></i>
+        </div>
+
+        <div>
+            <h2>2,480+</h2>
+            <p>Citizens</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= REPORT ISSUE ================= -->
+
+<section id="report" class="section">
+
+    <div class="section-title">
+
+        <span>CITIZEN PORTAL</span>
+
+        <h2>Report a Civic Issue</h2>
+
+        <p>
+            Help improve your city by reporting problems
+            in your neighbourhood.
+        </p>
+
+    </div>
+
+
+    <div class="report-container">
+
+        <div class="report-form">
+
+            <h3>
+                <i class="fa-solid fa-file-circle-plus"></i>
+                Issue Information
+            </h3>
+
+            <label>Issue Title</label>
+
+            <input
+                type="text"
+                placeholder="Example: Large pothole near college"
+            >
+
+
+            <label>Issue Category</label>
+
+            <select>
+
+                <option>Select Category</option>
+                <option>Road Damage</option>
+                <option>Garbage</option>
+                <option>Streetlight</option>
+                <option>Water Leakage</option>
+                <option>Drainage</option>
+                <option>Public Safety</option>
+
+            </select>
+
+
+            <label>Description</label>
+
+            <textarea
+                rows="5"
+                placeholder="Describe the civic issue..."
+            ></textarea>
+
+        </div>
+
+
+        <div class="report-form">
+
+            <h3>
+                <i class="fa-solid fa-location-dot"></i>
+                Location & Evidence
+            </h3>
+
+
+            <label>Location</label>
+
+            <div class="location-input">
+
+                <input
+                    type="text"
+                    placeholder="Enter location"
+                >
+
+                <button>
+                    <i class="fa-solid fa-location-crosshairs"></i>
+                    GPS
+                </button>
+
+            </div>
+
+
+            <label>Upload Photo / Video</label>
+
+            <div class="upload">
+
+                <i class="fa-solid fa-cloud-arrow-up"></i>
+
+                <h4>Upload Evidence</h4>
+
+                <p>
+                    Drag & drop or choose a file
+                </p>
+
+                <input type="file">
+
+            </div>
+
+
+            <button class="submit-btn">
+                <i class="fa-solid fa-paper-plane"></i>
+                Submit Civic Report
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= AI PROCESS ================= -->
+
+<section class="ai-section">
+
+    <div class="section-title">
+
+        <span>INTELLIGENT PROCESSING</span>
+
+        <h2>AI-Powered Civic Resolution</h2>
+
+        <p>
+            Our system intelligently processes every complaint.
+        </p>
+
+    </div>
+
+
+    <div class="process">
+
+        <div class="process-card">
+
+            <div class="process-icon">
+                <i class="fa-solid fa-camera"></i>
+            </div>
+
+            <span>01</span>
+
+            <h3>Report</h3>
+
+            <p>
+                Citizen submits photo, description
+                and location.
+            </p>
+
+        </div>
+
+
+        <div class="arrow">
+            →
+        </div>
+
+
+        <div class="process-card">
+
+            <div class="process-icon">
+                <i class="fa-solid fa-robot"></i>
+            </div>
+
+            <span>02</span>
+
+            <h3>AI Analysis</h3>
+
+            <p>
+                AI validates and classifies the issue.
+            </p>
+
+        </div>
+
+
+        <div class="arrow">
+            →
+        </div>
+
+
+        <div class="process-card">
+
+            <div class="process-icon">
+                <i class="fa-solid fa-route"></i>
+            </div>
+
+            <span>03</span>
+
+            <h3>Assignment</h3>
+
+            <p>
+                Issue is assigned to the correct department.
+            </p>
+
+        </div>
+
+
+        <div class="arrow">
+            →
+        </div>
+
+
+        <div class="process-card">
+
+            <div class="process-icon">
+                <i class="fa-solid fa-person-digging"></i>
+            </div>
+
+            <span>04</span>
+
+            <h3>Resolution</h3>
+
+            <p>
+                Field workers resolve the problem.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= TRACK ISSUE ================= -->
+
+<section id="track" class="section">
+
+    <div class="section-title">
+
+        <span>COMPLAINT TRACKING</span>
+
+        <h2>Track Your Issue</h2>
+
+        <p>
+            Monitor the status of your complaint in real time.
+        </p>
+
+    </div>
+
+
+    <div class="tracking-box">
+
+        <div class="search-box">
+
+            <i class="fa-solid fa-magnifying-glass"></i>
+
+            <input
+                type="text"
+                placeholder="Enter Complaint ID e.g. CIV-1001"
+            >
+
+            <button>
+                Track
+            </button>
+
+        </div>
+
+
+        <div class="complaint-card">
+
+            <div class="complaint-header">
+
+                <div>
+
+                    <span class="complaint-id">
+                        CIV-1001
+                    </span>
+
+                    <h3>
+                        Large pothole near college gate
+                    </h3>
+
+                </div>
+
+                <span class="status">
+                    IN PROGRESS
+                </span>
+
+            </div>
+
+
+            <div class="complaint-info">
+
+                <span>
+                    <i class="fa-solid fa-road"></i>
+                    Road Damage
+                </span>
+
+                <span>
+                    <i class="fa-solid fa-location-dot"></i>
+                    Siddhant College Road
+                </span>
+
+                <span>
+                    <i class="fa-solid fa-building"></i>
+                    Road Department
+                </span>
+
+                <span>
+                    <i class="fa-solid fa-triangle-exclamation"></i>
+                    High Priority
+                </span>
+
+            </div>
+
+
+            <div class="timeline">
+
+                <div class="timeline-item completed">
+
+                    <div class="timeline-circle">
+                        ✓
+                    </div>
+
+                    <div>
+                        <strong>Complaint Submitted</strong>
+                        <p>15 Aug 2026 · 09:15 AM</p>
+                    </div>
+
+                </div>
+
+
+                <div class="timeline-item completed">
+
+                    <div class="timeline-circle">
+                        ✓
+                    </div>
+
+                    <div>
+                        <strong>AI Classification</strong>
+                        <p>Road Damage · High Priority</p>
+                    </div>
+
+                </div>
+
+
+                <div class="timeline-item active">
+
+                    <div class="timeline-circle">
+                        3
+                    </div>
+
+                    <div>
+                        <strong>Field Worker Assigned</strong>
+                        <p>Work order generated</p>
+                    </div>
+
+                </div>
+
+
+                <div class="timeline-item">
+
+                    <div class="timeline-circle">
+                        4
+                    </div>
+
+                    <div>
+                        <strong>Issue Resolved</strong>
+                        <p>Waiting for completion</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= ADMIN DASHBOARD ================= -->
+
+<section id="dashboard" class="dashboard-section">
+
+    <div class="section-title">
+
+        <span>ADMIN PANEL</span>
+
+        <h2>Municipal Dashboard</h2>
+
+        <p>
+            Monitor complaints, departments and civic performance.
+        </p>
+
+    </div>
+
+
+    <div class="admin-cards">
+
+        <div class="admin-card">
+
+            <div>
+                <span>Total Issues</span>
+                <h2>1,275</h2>
+            </div>
+
+            <i class="fa-solid fa-chart-column"></i>
+
+        </div>
+
+
+        <div class="admin-card">
+
+            <div>
+                <span>Pending</span>
+                <h2>148</h2>
+            </div>
+
+            <i class="fa-solid fa-clock"></i>
+
+        </div>
+
+
+        <div class="admin-card">
+
+            <div>
+                <span>High Priority</span>
+                <h2>64</h2>
+            </div>
+
+            <i class="fa-solid fa-triangle-exclamation"></i>
+
+        </div>
+
+
+        <div class="admin-card">
+
+            <div>
+                <span>Resolved</span>
+                <h2>1,127</h2>
+            </div>
+
+            <i class="fa-solid fa-circle-check"></i>
+
+        </div>
+
+    </div>
+
+
+    <div class="analytics-container">
+
+        <div class="analytics-card">
+
+            <h3>Issue Distribution</h3>
+
+            <div class="bar">
+
+                <span>Road Damage</span>
+
+                <div>
+                    <b style="width:82%"></b>
+                </div>
+
+                <strong>82%</strong>
+
+            </div>
+
+
+            <div class="bar">
+
+                <span>Garbage</span>
+
+                <div>
+                    <b style="width:67%"></b>
+                </div>
+
+                <strong>67%</strong>
+
+            </div>
+
+
+            <div class="bar">
+
+                <span>Streetlight</span>
+
+                <div>
+                    <b style="width:52%"></b>
+                </div>
+
+                <strong>52%</strong>
+
+            </div>
+
+
+            <div class="bar">
+
+                <span>Water</span>
+
+                <div>
+                    <b style="width:39%"></b>
+                </div>
+
+                <strong>39%</strong>
+
+            </div>
+
+        </div>
+
+
+        <div class="analytics-card">
+
+            <h3>Department Performance</h3>
+
+            <div class="performance">
+
+                <div class="performance-circle">
+                    92%
+                </div>
+
+                <h3>Road Department</h3>
+
+                <p>
+                    Excellent resolution performance
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= BENEFITS ================= -->
+
+<section id="about" class="benefits">
+
+    <div class="section-title">
+
+        <span>KEY FEATURES</span>
+
+        <h2>Why DEV-DYNASTY?</h2>
+
+    </div>
+
+
+    <div class="benefit-grid">
+
+        <div class="benefit">
+
+            <i class="fa-solid fa-robot"></i>
+
+            <h3>AI Classification</h3>
+
+            <p>
+                Automatically identify and categorize civic problems.
+            </p>
+
+        </div>
+
+
+        <div class="benefit">
+
+            <i class="fa-solid fa-location-dot"></i>
+
+            <h3>GPS Tracking</h3>
+
+            <p>
+                Capture the exact location of every complaint.
+            </p>
+
+        </div>
+
+
+        <div class="benefit">
+
+            <i class="fa-solid fa-copy"></i>
+
+            <h3>Duplicate Detection</h3>
+
+            <p>
+                Prevent repeated complaints for the same issue.
+            </p>
+
+        </div>
+
+
+        <div class="benefit">
+
+            <i class="fa-solid fa-chart-line"></i>
+
+            <h3>Smart Analytics</h3>
+
+            <p>
+                Identify civic hotspots and emerging trends.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <div class="footer-logo">
+
+        <div class="logo-icon">
+            <i class="fa-solid fa-city"></i>
+        </div>
+
+        <div>
+            <h2>DEV-DYNASTY</h2>
+
+            <p>
+                Crowdsourced Civic Issue Reporting
+                & Resolution System
+            </p>
+        </div>
+
+    </div>
+
+
+    <div class="footer-links">
+
+        <a href="#home">Home</a>
+        <a href="#report">Report Issue</a>
+        <a href="#track">Track</a>
+        <a href="#dashboard">Dashboard</a>
+
+    </div>
+
+
+    <div class="footer-bottom">
+
+        <p>
+            Smart India Hackathon Project © 2026
+        </p>
+
+        <p>
+            Built by <strong>DEV-DYNASTY</strong>
+        </p>
+
+    </div>
+
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
